@@ -1,0 +1,13 @@
+seed: 42
+architecture: efficientnet_b0
+num_classes: 7
+pretrained: true
+head_epochs: 3
+fine_tune_epochs: 12
+head_learning_rate: 0.001
+backbone_learning_rate: 0.0001
+fine_tune_head_learning_rate: 0.0003
+weight_decay: 0.0001
+early_stopping_patience: 5
+selection_metric: validation_macro_f1
+class_weighting: balanced_inverse_frequency
